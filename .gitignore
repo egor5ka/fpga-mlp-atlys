@@ -1,0 +1,11 @@
+build/
+.venv/
+__pycache__/
+*.lic
+*.bit
+*.ghw
+CLAUDE.md
+local.mk
+.DS_Store
+*.cast
+*.gif
